@@ -6,7 +6,7 @@ Advanced Data Science Lab Project - classifies news text as **real** or **fake**
 |---|---|
 | **Live demo** | `<paste your Streamlit URL here>` |
 | **Colab notebook** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPO/blob/main/FakeNewsDetection.ipynb) |
-| **Team** | `<Name 1>`, `<Name 2>` |
+| **Team** | `MOHAK RAJ MONDAL`, `KASH BANERJEE` |
 
 ## Pipeline
 1. **Data** - Kaggle *Fake and Real News Dataset* (ISOT): ~44k articles (`Fake.csv`, `True.csv`).
